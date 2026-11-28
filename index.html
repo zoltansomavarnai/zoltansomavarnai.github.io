@@ -11,6 +11,9 @@
   <meta name="color-scheme" content="light">
 
   <link rel="canonical" href="https://zoltansomavarnai.github.io/">
+  <link rel="alternate" hreflang="hu" href="https://zoltansomavarnai.github.io/">
+  <link rel="alternate" hreflang="en" href="https://zoltansomavarnai.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://zoltansomavarnai.github.io/">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -21,6 +24,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Várnai Zoltán Soma">
   <meta property="og:locale" content="hu_HU">
+  <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:title" content="Várnai Zoltán Soma – Freelance IT Delivery és Programmenedzser">
   <meta property="og:description" content="IT delivery-, program- és termékmenedzser vállalkozói szerződéssel. 210+ ügyfél, közel 70 ügyfélbevezetés, 12+ sikeres külső audit.">
   <meta property="og:url" content="https://zoltansomavarnai.github.io/">
@@ -95,7 +99,7 @@
         "@id": "https://zoltansomavarnai.github.io/#website",
         "name": "Várnai Zoltán Soma",
         "url": "https://zoltansomavarnai.github.io/",
-        "inLanguage": "hu",
+        "inLanguage": ["hu", "en"],
         "publisher": { "@id": "https://zoltansomavarnai.github.io/#person" },
         "dateModified": "2026-11-28"
       },
@@ -162,6 +166,10 @@
         </ul>
       </nav>
       <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Nyelv">
+          <span aria-current="page" lang="hu">HU</span>
+          <a href="/en/" hreflang="en" lang="en">EN</a>
+        </div>
         <a class="btn btn-primary btn-small header-cta" href="mailto:soma.varnai@gmail.com">Írjon nekem</a>
       </div>
     </div>
@@ -594,7 +602,7 @@
       </ul>
     </div>
   </footer>
-  <!-- Cloudflare Web Analytics (sütimentes látogatottságmérés). A CLOUDFLARE_TOKEN_IDE helyére a Cloudflare-től kapott token kerül. -->
+  <!-- Cloudflare Web Analytics (sütimentes látogatottságmérés). A tokent a lenti sorba, az idézőjelek közé kell beírni. -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "CLOUDFLARE_TOKEN_IDE"}'></script>
 </body>
 </html>
